@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --primary: #0f766e;
+  --primary-foreground: #ffffff;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+@layer base {
+  h1 {
+    @apply text-3xl md:text-4xl font-bold text-slate-900;
+  }
+  h2 {
+    @apply text-2xl md:text-3xl font-bold text-slate-900;
+  }
+  p, label, input, select, textarea, button {
+    @apply text-base;
+  }
+}
